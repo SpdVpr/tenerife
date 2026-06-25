@@ -416,7 +416,7 @@ export function getArrivalInfoEmail(booking: BookingData & { id: string; booking
             </div>
             <p style="margin: 10px 0 5px 0;"><strong>Kód pro otevření:</strong></p>
             <div style="background: #1e40af; color: white; font-size: 32px; font-weight: bold; text-align: center; padding: 18px; border-radius: 8px; letter-spacing: 10px; margin: 8px 0;">
-              3377
+              2604
             </div>
             <p style="margin: 10px 0 0 0; font-size: 13px; color: #475569;">
               ⚠️ Po odjezdu prosím klíče vraťte zpět do key boxu a zavřete ho.
@@ -461,7 +461,7 @@ JAK NAJÍT APARTMÁN:
 3. Pokračujte chodbou nahoru a doleva
 4. Byt č. 5, 1. patro
 
-KEY BOX — KÓD: 3377
+KEY BOX — KÓD: 2604
 Klíče jsou v schránce u vchodu do apartmánu.
 Po odjezdu klíče vraťte zpět do key boxu.
 
